@@ -292,6 +292,8 @@ Official integrations are maintained by companies building production ready MCP 
 
 ## Community Servers
 
+- [CRMforAgents.ai](https://crmforagents.ai) - AI-native CRM built for AI agents with MCP server, per-agent keys and permissions, approval workflows, and full change rollback.
+
 A growing set of community-developed and maintained servers demonstrates various applications of MCP across different domains.
 
 - **[AllInOneMCP](https://github.com/particlefuture/MCPDiscovery) - MCP of MCPs. A central hub for MCP servers. Helps you discover available MCP servers and learn how to install and use them. REMOTE! Use the url [https://mcp.pfvc.io/mcp/](https://mcp.pfvc.io/mcp/) to add the server. **Remember the final backslash\*\*.
